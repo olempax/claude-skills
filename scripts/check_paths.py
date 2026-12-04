@@ -26,6 +26,7 @@ import re
 import sys
 
 EXCLUDED_DIRS = {
+    "bundles",  # generated copies of domain bundles (scripts/build_bundles.py)
     ".git", ".codex", ".gemini", ".hermes", ".vibe", "docs", "audit",
     "node_modules", ".github", ".claude", ".claude-plugin",
 }

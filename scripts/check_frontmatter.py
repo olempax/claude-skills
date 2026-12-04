@@ -49,6 +49,7 @@ except ImportError:  # pragma: no cover - CI installs yamllint, which vendors Py
     sys.exit(2)
 
 EXCLUDED_DIRS = {
+    "bundles",  # generated copies of domain bundles (scripts/build_bundles.py)
     ".git", ".codex", ".gemini", ".hermes", ".vibe", "docs", "audit",
     "node_modules", ".github", ".claude-plugin",
 }

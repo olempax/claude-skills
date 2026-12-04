@@ -35,6 +35,7 @@ REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 # Top-level directories that are never skill domains (sync copies, docs, VCS).
 EXCLUDE_TOP_LEVEL = {
+    "bundles",  # generated copies of domain bundles (scripts/build_bundles.py)
     ".git", ".github", ".codex", ".gemini", ".hermes", ".vibe", ".claude",
     ".claude-plugin", ".codex-plugin", "docs", "audit", "node_modules",
     "integrations", "eval-workspace", "templates", "standards", "assets",

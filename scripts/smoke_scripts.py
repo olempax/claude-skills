@@ -35,6 +35,7 @@ TIMEOUT_SECONDS = 15
 
 # Directory names pruned anywhere in the walk.
 EXCLUDE_DIRS = {
+    "bundles",  # generated copies of domain bundles (scripts/build_bundles.py)
     ".git", ".codex", ".gemini", ".hermes", ".vibe", "docs", "audit",
     "node_modules", "integrations", "eval-workspace", "site",
     "__pycache__", ".venv", "venv",

@@ -138,6 +138,12 @@ jobs:
         run: |
           python3 scripts/check_dual_publish.py
 
+      # Domain bundles are served from generated copies under bundles/, because
+      # the Claude app skips a plugin whose folder holds another plugin.json.
+      - name: Bundle drift guard (gate G16 — blocking)
+        run: |
+          python3 scripts/build_bundles.py --check
+
       # Proposed by audit/newgen-2026-06 and never built, which is why retired
       # model IDs survived two later audits. The tree is now clean, so this is
       # blocking. A deliberate reference needs an entry with a reason in

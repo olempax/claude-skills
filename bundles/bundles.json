@@ -1,0 +1,12 @@
+{
+  "bundles": {
+    "business-growth-skills": "business-growth",
+    "c-level-skills": "c-level-advisor",
+    "engineering-advanced-skills": "engineering",
+    "engineering-skills": "engineering-team",
+    "finance-skills": "finance",
+    "marketing-skills": "marketing-skill",
+    "product-skills": "product-team",
+    "ra-qm-skills": "ra-qm-team"
+  }
+}

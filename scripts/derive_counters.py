@@ -43,6 +43,7 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 
 # Top-level directories excluded from the canonical tree.
 EXCLUDED_TOP_LEVEL = {
+    "bundles",  # generated copies of domain bundles (scripts/build_bundles.py)
     ".git",
     ".codex",
     ".codex-plugin",

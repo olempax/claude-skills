@@ -107,7 +107,8 @@ def main():
     args = ap.parse_args()
     roots = sorted({os.path.dirname(os.path.dirname(p)) for p in
                     glob.glob(os.path.join(REPO, "**", "hooks", "skill_router.py"), recursive=True)
-                    if "/." not in os.path.relpath(p, REPO)})
+                    if "/." not in os.path.relpath(p, REPO)
+                    and not os.path.relpath(p, REPO).replace(os.sep, "/").startswith("bundles/")})
     problems = []
     for root in roots:
         check(root, problems)

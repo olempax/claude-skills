@@ -44,7 +44,8 @@ RESERVED = {
     "design", "slides", "dataviz", "team-onboarding", "import", "color",
 }
 
-SKIP_DIRS = {".git", ".gemini", ".codex", ".vibe", ".hermes", "docs",
+SKIP_DIRS = {
+    "bundles",  # generated copies of domain bundles (scripts/build_bundles.py)".git", ".gemini", ".codex", ".vibe", ".hermes", "docs",
              "eval-workspace", "node_modules"}
 
 NAME_RE = re.compile(r'^name:\s*["\']?([A-Za-z0-9_-]+)["\']?\s*$', re.M)

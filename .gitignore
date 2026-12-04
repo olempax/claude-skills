@@ -59,6 +59,7 @@ megaprompts/
 
 # Pytest suite (maintainer quality gate; not user-consumable)
 tests/
+!bundles/**/tests/
 
 # Autoresearch agent workspace
 .autoresearch/

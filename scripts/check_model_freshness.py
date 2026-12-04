@@ -38,6 +38,7 @@ import sys
 # Excludes both directory names (pruned during walk) and individual filenames
 # (e.g. CHANGELOG.md) — membership is checked against dirnames AND filenames.
 EXCLUDED_NAMES = {
+    "bundles",  # generated copies of domain bundles (scripts/build_bundles.py)
     ".git", ".codex", ".gemini", ".hermes", ".vibe", "node_modules",
     "docs",   # generated mirror; fix the source instead
     "audit",  # audit records quote stale IDs on purpose, that is their job

@@ -83,9 +83,16 @@ def main():
             if any(c.startswith(prefix) or c in files for c in changed):
                 chosen.append(p)
 
+    # A bundle under bundles/ is generated from its domain folder's manifest
+    # (scripts/build_bundles.py), so bump that one too or the next build
+    # would put the old version back.
+    bundle_origins = json.load(open(os.path.join(REPO_ROOT, "bundles", "bundles.json")))["bundles"]
     for p in chosen:
         set_manifest(os.path.join(REPO_ROOT, os.path.normpath(p["source"]), ".claude-plugin", "plugin.json"),
                      args.to, args.dry_run)
+        if p["name"] in bundle_origins:
+            set_manifest(os.path.join(REPO_ROOT, bundle_origins[p["name"]], ".claude-plugin", "plugin.json"),
+                         args.to, args.dry_run)
     set_marketplace([p["name"] for p in chosen], args.to, args.dry_run)
     # Keep the agent-agnostic Codex/ChatGPT marketplace in lockstep with Claude.
     if not args.dry_run and chosen:

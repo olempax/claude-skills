@@ -13,7 +13,7 @@ RUNNER = os.path.join(
     "engineering/write-a-skill/skills/write-a-skill/scripts/skill_review_checklist_runner.py"
 )
 
-EXCLUDE_PATTERNS = ("node_modules", "/.codex/", "/.gemini/", "/.cursor/", "/.cline/", "/site/", "/.git/", "/templates/", "assets/sample-skill")
+EXCLUDE_PATTERNS = ("node_modules", "/.codex/", "/.gemini/", "/.cursor/", "/.cline/", "/site/", "/.git/", "/templates/", "assets/sample-skill", "/bundles/")
 
 
 def find_skills():

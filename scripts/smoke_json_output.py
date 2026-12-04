@@ -48,6 +48,7 @@ TIMEOUT_SECONDS = 20
 
 # Reuse the same exclusion set + exceptions file as the --help gate.
 EXCLUDE_DIRS = {
+    "bundles",  # generated copies of domain bundles (scripts/build_bundles.py)
     ".git", ".codex", ".gemini", ".hermes", ".vibe", "docs", "audit",
     "node_modules", "integrations", "eval-workspace", "site",
     "__pycache__", ".venv", "venv",

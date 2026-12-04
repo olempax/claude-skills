@@ -25,6 +25,7 @@ import sys
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 EXCLUDED_TOP_LEVEL = {
+    "bundles",  # generated copies of domain bundles (scripts/build_bundles.py)
     ".git", ".codex", ".gemini", ".hermes", ".vibe", ".claude", "audit", "node_modules",
     "documentation", "megaprompts", "eval-workspace", "site",
 }
